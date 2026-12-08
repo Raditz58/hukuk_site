@@ -2,7 +2,7 @@
 title: Ayıplı Mal ve Ayıplı Hizmet Nedeniyle Tüketici Hakları ve Başvuru Süreleri
 date: 20 Kasım 2026
 category: Genel Hukuk
-coverImage: /assets/images/4e76de4c-2fa4-4a5a-aa61-a50d2e7fb235.jpg
+coverImage: /assets/images/4e76de4c-2fa4-4a5a-aa61-a50d2e7fb235.webp
 summary: Ayıplı mal ve ayıplı hizmet karşısında tüketicilerin sahip olduğu
   haklar; ürün iadesi, ücretsiz onarım, bedel indirimi ve tazminat talepleri.
   6502 sayılı Tüketicinin Korunması Hakkında Kanun kapsamında zamanaşımı
@@ -63,7 +63,7 @@ Tüketici uyuşmazlıklarında en önemli konulardan biri zamanaşımı süreler
 
 
 
-![](/assets/images/image_5b32e45c.jpg)
+![](/assets/images/image_5b32e45c.webp)
 
 Bu süreler, kanunda veya taraflar arasındaki sözleşmede daha uzun bir süre belirlenmemişse uygulanır. Ayıbın ağır kusur veya hile ile gizlenmesi hâlinde ise zamanaşımı hükümleri uygulanmaz (6502 sayılı Kanun m. 12 ve 16).
 

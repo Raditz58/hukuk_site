@@ -84,14 +84,24 @@ function getSvgIcon(name) {
 function bindSettings(settings) {
   if (!settings) return;
 
-  // Brand / Page Title / Footer
+  // Brand / Page Title / Meta Description / Footer
   if (settings.lawyer_name) {
     const brandText = document.getElementById('brand-text');
     if (brandText) {
       const subText = settings.lawyer_title || 'HUKUK & DANIŞMANLIK';
       brandText.innerHTML = `${escapeHtml(settings.lawyer_name.toUpperCase())}<small id="brand-subtitle">${escapeHtml(subText.toUpperCase())}</small>`;
     }
-    document.title = `${settings.lawyer_name} | ${settings.lawyer_title || 'Hukuk & Danışmanlık'}`;
+  }
+  if (!document.body.classList.contains('is-subpage')) {
+    if (settings.seo_title) {
+      document.title = settings.seo_title;
+    } else if (settings.lawyer_name) {
+      document.title = `${settings.lawyer_name} | ${settings.lawyer_title || 'Hukuk & Danışmanlık'}`;
+    }
+    if (settings.seo_description) {
+      const metaDesc = document.querySelector('meta[name="description"]');
+      if (metaDesc) metaDesc.setAttribute('content', settings.seo_description);
+    }
   }
 
   const footerText = document.getElementById('footer-text');
@@ -146,7 +156,8 @@ function bindSettings(settings) {
   if (settings.hero_headline) {
     const heroH1 = document.querySelector('.hero h1');
     if (heroH1) {
-      heroH1.innerHTML = `${escapeHtml(settings.hero_headline)}<em>${escapeHtml(settings.hero_subheadline || '')}</em>`;
+      const srSpan = `<span class="sr-only"> — ${escapeHtml(settings.lawyer_name || 'Av. Sümeyra Culfa')} Hukuk &amp; Danışmanlık, Şişli, İstanbul</span>`;
+      heroH1.innerHTML = `${escapeHtml(settings.hero_headline)}<em>${escapeHtml(settings.hero_subheadline || '')}</em>${srSpan}`;
     }
   }
   if (settings.hero_image) {
@@ -326,7 +337,7 @@ function renderValuesStrip(valuesItems, valuesQuote) {
   container.appendChild(quoteDiv);
 }
 
-// Render Practice Area Carousel (shows ALL practices with smooth sliding)
+// Render Practice Area Carousel (shows ALL practices with smooth sliding & SEO links)
 let practiceCarouselState = { index: 0, timer: null };
 
 function renderPractices(practices) {
@@ -341,22 +352,21 @@ function renderPractices(practices) {
 
   track.innerHTML = '';
   practices.forEach((p) => {
-    const card = document.createElement('div');
+    const card = document.createElement('a');
     card.className = 'practice-card';
-    card.setAttribute('role', 'button');
-    card.setAttribute('tabindex', '0');
+    const pageUrl = `/calisma-alanlari/${p.urlSlug || p.slug}.html`;
+    card.href = pageUrl;
     card.setAttribute('aria-label', `${p.title} ${p.subtitle || 'Hukuku'}`);
 
-    const imgSrc = p.image || '/assets/images/ticaret-hukuku.jpg';
+    const imgSrc = p.image || '/assets/images/ticaret-hukuku.webp';
     card.innerHTML = `
       <img class="practice-card-blur" src="${imgSrc}" alt="" aria-hidden="true" loading="lazy">
-      <img class="practice-card-img" src="${imgSrc}" alt="${escapeHtml(p.title)}" loading="lazy">
+      <img class="practice-card-img" src="${imgSrc}" alt="${escapeHtml(p.title)} ${escapeHtml(p.subtitle || 'Hukuku')} — Av. Sümeyra Culfa" loading="lazy">
       <span>${escapeHtml(p.title)}<small>${escapeHtml(p.subtitle || 'Hukuku')}</small></span>
     `;
 
-    card.addEventListener('click', () => openPracticeModal(p));
-    card.addEventListener('keydown', (e) => {
-      if (e.key === 'Enter' || e.key === ' ') {
+    card.addEventListener('click', (e) => {
+      if (!e.ctrlKey && !e.metaKey && !e.shiftKey && e.button === 0) {
         e.preventDefault();
         openPracticeModal(p);
       }
@@ -458,7 +468,6 @@ function renderPractices(practices) {
     carousel.addEventListener('mouseenter', stopAutoSlide);
     carousel.addEventListener('mouseleave', restartAutoSlide);
 
-    // Touch swipe support for mobile
     let touchStartX = 0;
     carousel.addEventListener('touchstart', (e) => {
       touchStartX = e.changedTouches[0].screenX;
@@ -494,7 +503,7 @@ function handleArticleClick(article) {
   }
 }
 
-// Render Articles Grid (with paging if > 3 articles)
+// Render Articles Grid (with paging if > 3 articles + SEO links)
 let articlesPageOffset = 0;
 
 function renderArticles(articles) {
@@ -514,21 +523,25 @@ function renderArticles(articles) {
     }
 
     items.forEach((art) => {
-      const card = document.createElement('article');
+      const card = document.createElement('a');
       card.className = 'article';
-      card.setAttribute('role', 'button');
-      card.setAttribute('tabindex', '0');
+      const pdfUrl = getArticlePdfUrl(art);
+      const articleUrl = `/makaleler/${art.urlSlug || art.slug}.html`;
+      card.href = (pdfUrl && art.directPdf !== false) ? pdfUrl : articleUrl;
+      if (pdfUrl && art.directPdf !== false) {
+        card.target = '_blank';
+        card.rel = 'noopener noreferrer';
+      }
       card.setAttribute('aria-label', art.title);
 
-      const imgSrc = art.coverImage || '/assets/images/makale-ticaret.jpg';
-      const pdfUrl = getArticlePdfUrl(art);
+      const imgSrc = art.coverImage || '/assets/images/makale-ticaret.webp';
       const pdfBadge = pdfUrl ? `<span class="article-pdf-pill">PDF</span>` : '';
       const hintText = pdfUrl ? 'Orijinal PDF\'i Aç →' : 'Makaleyi Oku →';
 
       card.innerHTML = `
         <div class="article-img-wrap">
           <img class="article-img-blur" src="${imgSrc}" alt="" aria-hidden="true" loading="lazy">
-          <img class="article-img-main" src="${imgSrc}" alt="${escapeHtml(art.title)}" loading="lazy">
+          <img class="article-img-main" src="${imgSrc}" alt="${escapeHtml(art.title)} — Av. Sümeyra Culfa" loading="lazy">
           ${pdfBadge}
         </div>
         <div class="article-body">
@@ -540,9 +553,8 @@ function renderArticles(articles) {
         </div>
       `;
 
-      card.addEventListener('click', () => handleArticleClick(art));
-      card.addEventListener('keydown', (e) => {
-        if (e.key === 'Enter' || e.key === ' ') {
+      card.addEventListener('click', (e) => {
+        if (!e.ctrlKey && !e.metaKey && !e.shiftKey && e.button === 0) {
           e.preventDefault();
           handleArticleClick(art);
         }
@@ -627,7 +639,7 @@ function openAllArticlesModal(articles) {
 
   const list = Array.isArray(articles) ? articles : [];
   const rowsHtml = list.map((art, idx) => {
-    const imgSrc = art.coverImage || '/assets/images/makale-ticaret.jpg';
+    const imgSrc = art.coverImage || '/assets/images/makale-ticaret.webp';
     const pdfUrl = getArticlePdfUrl(art);
     const badge = pdfUrl ? '<span style="color:var(--gold-dark); font-weight:600;"> • Orijinal PDF</span>' : '';
     return `
@@ -698,8 +710,9 @@ function openArticleModal(article) {
   const modalContent = document.getElementById('modal-body-dynamic');
   if (!overlay || !modalContent || !article) return;
 
-  const imgSrc = article.coverImage || '/assets/images/makale-ticaret.jpg';
+  const imgSrc = article.coverImage || '/assets/images/makale-ticaret.webp';
   const pdfUrl = getArticlePdfUrl(article);
+  const articlePageUrl = `/makaleler/${article.urlSlug || article.slug}.html`;
   const formattedHtml = parseSimpleMarkdown(article.body || article.summary || '');
   const pdfButtonHtml = pdfUrl
     ? `<a class="btn dark-btn" href="${escapeHtml(pdfUrl)}" target="_blank" rel="noopener noreferrer">Orijinal PDF'e Git&nbsp; →</a>`
@@ -717,7 +730,7 @@ function openArticleModal(article) {
       ${formattedHtml}
     </div>
     <div class="modal-footer">
-      <div style="font-size:14px; color:#555;">Hukuki bilgi ve sorularınız için telefon veya e-posta yoluyla bize ulaşabilirsiniz.</div>
+      <div style="font-size:14px; color:#555;"><a href="${escapeHtml(articlePageUrl)}" style="text-decoration:underline; color:var(--gold-dark);">Makale Sayfasına Git ↗</a></div>
       <div class="modal-footer-actions">
         ${pdfButtonHtml}
         <button class="btn dark-btn" onclick="closeModal();">Kapat</button>
@@ -734,7 +747,8 @@ function openPracticeModal(practice) {
   const modalContent = document.getElementById('modal-body-dynamic');
   if (!overlay || !modalContent || !practice) return;
 
-  const imgSrc = practice.image || '/assets/images/ticaret-hukuku.jpg';
+  const imgSrc = practice.image || '/assets/images/ticaret-hukuku.webp';
+  const practicePageUrl = `/calisma-alanlari/${practice.urlSlug || practice.slug}.html`;
   const servicesHtml = (practice.services && practice.services.length)
     ? `<ul>${practice.services.map(s => `<li>${escapeHtml(s)}</li>`).join('')}</ul>`
     : '';
@@ -748,7 +762,7 @@ function openPracticeModal(practice) {
       ${servicesHtml ? `<h4>Başlıca Hizmet Kalemlerimiz:</h4>${servicesHtml}` : ''}
     </div>
     <div class="modal-footer">
-      <div style="font-size:14px; color:#555;">Detaylı bilgi için telefon veya e-posta yoluyla bize ulaşabilirsiniz.</div>
+      <div style="font-size:14px; color:#555;"><a href="${escapeHtml(practicePageUrl)}" style="text-decoration:underline; color:var(--gold-dark);">Detay Sayfasını Aç ↗</a></div>
       <button class="btn dark-btn" onclick="closeModal();">Kapat</button>
     </div>
   `;

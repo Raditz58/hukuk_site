@@ -4,5 +4,8 @@
   "description": "Av. Sümeyra Culfa Hukuk & Danışmanlık Web Sitesi",
   "scripts": {
     "build": "node build_store.js"
+  },
+  "dependencies": {
+    "sharp": "^0.35.6"
   }
 }

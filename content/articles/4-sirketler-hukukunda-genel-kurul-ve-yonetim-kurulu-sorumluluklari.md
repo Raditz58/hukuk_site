@@ -2,7 +2,7 @@
 title: E-Ticaret Siteleri ve Dijital Platformlarda Yasal Uyum Yükümlülükleri
 date: 20 Ağustos 2026
 category: Ticaret Hukuku
-coverImage: /assets/images/cropped-image-woman-inputting-card-information-key-phone-laptop-while-shopping-online.jpg
+coverImage: /assets/images/cropped-image-woman-inputting-card-information-key-phone-laptop-while-shopping-online.webp
 summary: 6563 sayılı Kanun kapsamında ETBİS ve ticari elektronik ileti
   yükümlülükleri; KVKK ve çerez uygulamaları, mesafeli satış sözleşmeleri,
   tüketicinin cayma hakkı, pazaryeri platformlarının sorumlulukları ve web

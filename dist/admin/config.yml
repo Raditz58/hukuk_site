@@ -26,12 +26,14 @@ collections:
       - { label: "Yayın Tarihi", name: "date", widget: "string", hint: "Örnek: 20 Kasım 2026" }
       - { label: "Sıralama (Opsiyonel)", name: "order", widget: "number", value_type: "int", required: false, hint: "Küçük sayı en önce görünür (boş bırakılırsa tarihe göre sıralanır)" }
       - { label: "Kategori", name: "category", widget: "select", options: ["Genel Hukuk", "Ticaret Hukuku", "Şirketler Hukuku", "Fikrî ve Sınai Mülkiyet Hukuku", "Sözleşmeler Hukuku", "Tüketici Hukuku", "Aile Hukuku", "Miras Hukuku", "Borçlar Hukuku", "Otomotiv Hukuku", "Uyuşmazlık Çözümü"], default: "Genel Hukuk" }
-      - { label: "Kapak Görseli", name: "coverImage", widget: "image", default: "/assets/images/makale-ticaret.jpg" }
+      - { label: "Kapak Görseli", name: "coverImage", widget: "image", default: "/assets/images/makale-ticaret.webp", hint: "JPG/PNG yükleseniz bile yayın sırasında otomatik yeniden boyutlandırılıp WebP formatına dönüştürülür." }
       - { label: "Orijinal PDF Linki (URL)", name: "pdfLink", widget: "string", required: false, hint: "Örnek: https://... (Tıklandığında orijinal PDF sayfasına gider)" }
       - { label: "veya PDF Dosyası Yükle", name: "pdfFile", widget: "file", required: false, hint: "Doğrudan bilgisayarınızdan PDF yüklemek için kullanabilirsiniz" }
       - { label: "Tıklanınca Doğrudan PDF Linkini Aç", name: "directPdf", widget: "boolean", default: true, required: false, hint: "Açıkken PDF linki girilmişse makaleye tıklayınca doğrudan PDF linki yeni sekmede açılır." }
       - { label: "Kısa Özet (Ana Sayfa İçin)", name: "summary", widget: "text", required: false }
       - { label: "Makale Metni (Zengin Metin)", name: "body", widget: "markdown", required: false }
+      - { label: "SEO Başlığı (Google İçin - Opsiyonel)", name: "seoTitle", widget: "string", required: false, hint: "Boş bırakılırsa makale başlığı kullanılır." }
+      - { label: "SEO Açıklaması (Meta Description - Opsiyonel)", name: "seoDescription", widget: "text", required: false, hint: "Google arama sonuçlarında görünecek 140-160 karakterlik özet." }
 
   # -------------------------------------------------------------
   # ÇALIŞMA ALANLARI (PRACTICE AREAS)
@@ -48,9 +50,11 @@ collections:
       - { label: "Ana Başlık (1. Satır)", name: "title", widget: "string", hint: "Örnek: Ticaret" }
       - { label: "Alt Başlık (2. Satır)", name: "subtitle", widget: "string", default: "Hukuku" }
       - { label: "Sıralama", name: "order", widget: "number", value_type: "int", default: 1 }
-      - { label: "Kart Görseli", name: "image", widget: "image" }
+      - { label: "Kart Görseli", name: "image", widget: "image", hint: "JPG/PNG yükleseniz bile yayın sırasında otomatik yeniden boyutlandırılıp WebP formatına dönüştürülür." }
       - { label: "Detaylı Açıklama", name: "description", widget: "text" }
       - { label: "Hizmet Kapsamı / Maddeler", name: "services", widget: "list", field: { label: "Hizmet Kalemi", name: "item", widget: "string" } }
+      - { label: "SEO Başlığı (Google İçin - Opsiyonel)", name: "seoTitle", widget: "string", required: false }
+      - { label: "SEO Açıklaması (Meta Description - Opsiyonel)", name: "seoDescription", widget: "text", required: false }
 
   # -------------------------------------------------------------
   # SİTE AYARLARI, BÖLÜMLER, İLETİŞİM & YAYINLAR
@@ -60,19 +64,23 @@ collections:
     delete: false
     files:
       - name: "genel"
-        label: "1. Genel Bilgiler, İletişim, Yayınlar & Görseller"
+        label: "1. Genel Bilgiler, İletişim, Yayınlar & SEO"
         file: "content/settings.json"
         format: "json"
         fields:
+          - { label: "Site Alan Adı (Canonical URL)", name: "site_url", widget: "string", default: "https://sumeyraculfa.av.tr" }
+          - { label: "Ana Sayfa SEO Başlığı (Google Title)", name: "seo_title", widget: "string", default: "Av. Sümeyra Culfa | Hukuk & Danışmanlık — Şişli, İstanbul" }
+          - { label: "Ana Sayfa SEO Açıklaması (Meta Description)", name: "seo_description", widget: "text" }
+          - { label: "SEO Anahtar Kelimeler", name: "seo_keywords", widget: "string", required: false }
           - { label: "Büro / Avukat Adı (Üst Menü & Marka)", name: "lawyer_name", widget: "string", default: "Av. Sümeyra Culfa" }
           - { label: "Ünvan (Üst Menü Alt Yazı)", name: "lawyer_title", widget: "string", default: "HUKUK & DANIŞMANLIK" }
           - { label: "Hero Başlık (1. Satır)", name: "hero_headline", widget: "string", default: "Hukukta Güven." }
           - { label: "Hero İkinci Satır", name: "hero_subheadline", widget: "string", default: "Stratejik Yaklaşım." }
-          - { label: "Hero Arka Plan Görseli", name: "hero_image", widget: "image", default: "/assets/images/hero-bg.jpg", required: false }
+          - { label: "Hero Arka Plan Görseli", name: "hero_image", widget: "image", default: "/assets/images/hero-bg.webp", required: false }
           - { label: "Hakkımızda Üst Etiketi", name: "about_kicker", widget: "string", default: "Hakkımızda" }
           - { label: "Hakkımızda Ana Başlık", name: "about_title", widget: "string", default: "Av. Sümeyra Culfa" }
           - { label: "Hakkımızda Alt Başlık", name: "about_subtitle", widget: "string", default: "Hukuk & Danışmanlık" }
-          - { label: "Hakkımızda Görseli", name: "about_image", widget: "image", default: "/assets/images/avukat-sumeyra-culfa.jpg", required: false }
+          - { label: "Hakkımızda Görseli", name: "about_image", widget: "image", default: "/assets/images/avukat-sumeyra-culfa.webp", required: false }
           - { label: "Hakkımızda Metni", name: "about_text", widget: "text" }
           - { label: "Hakkımızda Buton Metni", name: "about_button_text", widget: "string", default: "Çalışma Alanlarımız" }
           - { label: "Çalışma Alanları Bölüm Başlığı", name: "practices_section_title", widget: "string", default: "ÇALIŞMA ALANLARIMIZ" }

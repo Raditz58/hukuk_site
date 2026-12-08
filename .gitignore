@@ -2,5 +2,7 @@
 Thumbs.db
 *.log
 
-# Local Netlify folder
+# Local Netlify & Node modules
 .netlify
+node_modules/
+scratch/

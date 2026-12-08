@@ -2,7 +2,7 @@
 title: Ticari Sözleşmelerde Cezai Şart ve Mücbir Sebep Maddelerinin Önemi
 date: 20 Eylül 2026
 category: Sözleşmeler Hukuku
-coverImage: /assets/images/stevepb-binding-contract-948442_1920.jpg
+coverImage: /assets/images/stevepb-binding-contract-948442_1920.webp
 summary: Ticari sözleşmelerde cezai şart ve mücbir sebep hükümlerinin önemi,
   sözleşmeye aykırılık hâlinde tarafların sorumlulukları ve hukuki sonuçları.
   Türk Borçlar Kanunu kapsamında cezai şart, gecikme cezası, mücbir sebep, ifa

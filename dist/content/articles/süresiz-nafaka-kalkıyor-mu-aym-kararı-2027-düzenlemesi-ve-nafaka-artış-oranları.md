@@ -3,7 +3,7 @@ title: Süresiz Nafaka Kalkıyor mu? AYM Kararı, 2027 Düzenlemesi ve Nafaka Ar
   Oranları
 date: 20.08.2026
 category: Genel Hukuk
-coverImage: /assets/images/alexas_fotos-cashbox-1642989_1920.jpg
+coverImage: /assets/images/alexas_fotos-cashbox-1642989_1920.webp
 summary: Anayasa Mahkemesinin 2026 yılında verdiği iptal kararıyla süresiz
   nafaka uygulamasında yeni bir dönem gündeme gelmiştir. 30 Haziran 2027'de
   yürürlüğe girecek kararın yoksulluk nafakasına etkisi, yeni düzenleme

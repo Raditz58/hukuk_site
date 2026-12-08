@@ -1,6 +1,6 @@
 [build]
   publish = "dist"
-  command = "node build_store.js"
+  command = "npm run build"
 
 # Decap CMS Admin yönlendirmesi
 [[redirects]]
@@ -15,6 +15,7 @@
     X-Frame-Options = "SAMEORIGIN"
     X-XSS-Protection = "1; mode=block"
     X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
 
 [[headers]]
   for = "/assets/*"

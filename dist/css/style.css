@@ -53,6 +53,18 @@ a {
   text-decoration: none;
 }
 
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
 .page {
   width: 100%;
   max-width: 1440px;
@@ -73,7 +85,7 @@ a {
   position: relative;
   color: #fff;
   background: linear-gradient(90deg, #101b2b 0%, rgba(16, 27, 43, 0.98) 35%, rgba(16, 27, 43, 0.25) 62%, rgba(16, 27, 43, 0) 100%),
-              url('../assets/images/hero-bg.jpg') right center / contain no-repeat,
+              url('../assets/images/hero-bg.webp') right center / contain no-repeat,
               #101b2b;
 }
 
@@ -1623,4 +1635,161 @@ a {
     width: 100%;
     height: 150px;
   }
+}
+
+/* ==========================================================================
+   SEO SUBPAGES (ÇALIŞMA ALANLARI & MAKALELER DETAY SAYFALARI)
+   ========================================================================== */
+.subpage-header {
+  background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy) 100%);
+  color: #fff;
+  border-bottom: 1px solid rgba(196, 167, 127, 0.35);
+}
+
+.subpage-header .topbar {
+  position: relative;
+  background: transparent;
+}
+
+.subpage-hero {
+  padding: 28px 4.8% 42px;
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+.subpage-breadcrumb {
+  font-family: var(--sans);
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.72);
+  margin-bottom: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.subpage-breadcrumb a:hover {
+  color: var(--gold);
+}
+
+.subpage-hero h1 {
+  font-size: clamp(30px, 3.8vw, 48px);
+  font-weight: 500;
+  line-height: 1.1;
+  margin: 0 0 12px;
+  color: #fff;
+}
+
+.subpage-meta {
+  font-family: var(--sans);
+  font-size: 13px;
+  color: var(--gold-light);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.subpage-main {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 42px 4.8% 56px;
+}
+
+.subpage-cover {
+  width: 100%;
+  max-height: 460px;
+  object-fit: contain;
+  background: var(--ivory-alt);
+  border: 1px solid var(--line-light);
+  display: block;
+  margin-bottom: 28px;
+}
+
+.subpage-article-body {
+  font-size: 18px;
+  line-height: 1.72;
+  color: #242b36;
+  font-family: var(--serif);
+}
+
+.subpage-article-body p {
+  margin: 0 0 18px;
+}
+
+.subpage-article-body h2,
+.subpage-article-body h3,
+.subpage-article-body h4 {
+  color: var(--navy);
+  margin: 26px 0 12px;
+  font-weight: 600;
+}
+
+.subpage-article-body ul,
+.subpage-article-body ol {
+  font-family: var(--sans);
+  font-size: 15px;
+  line-height: 1.65;
+  padding-left: 22px;
+  margin-bottom: 20px;
+}
+
+.subpage-article-body img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 20px auto;
+}
+
+.subpage-article-body blockquote {
+  margin: 22px 0;
+  padding: 14px 20px;
+  border-left: 3px solid var(--gold);
+  background: rgba(196, 167, 127, 0.12);
+  font-style: italic;
+  color: var(--navy);
+}
+
+.subpage-actions {
+  margin-top: 34px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.subpage-related {
+  margin-top: 44px;
+  padding-top: 28px;
+  border-top: 1px solid var(--line-light);
+}
+
+.subpage-related h3 {
+  font-size: 22px;
+  color: var(--navy);
+  margin: 0 0 16px;
+}
+
+.subpage-related-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.subpage-chip {
+  font-family: var(--sans);
+  font-size: 13px;
+  padding: 8px 14px;
+  border: 1px solid var(--line);
+  background: #fff;
+  color: var(--navy);
+  transition: var(--transition);
+}
+
+.subpage-chip:hover {
+  border-color: var(--gold);
+  background: var(--navy);
+  color: #fff;
 }
