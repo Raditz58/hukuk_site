@@ -4,8 +4,8 @@ title: Marka Tescili Neden Önemlidir? Marka Hakkına Tecavüz Hâlinde Başvuru
 date: 20 Ekim 2026
 category: Fikri Mülkiyet Hukuku
 coverImage: /assets/images/branding-advertisment-copyright-value-profile-concept.webp
-pdfFile: /assets/images/•-hukuk-genel-kurulu-2024-307-e.-2025-609-k..pdf
-directPdf: true
+pdfFile: ""
+directPdf: false
 summary: Marka tescilinin önemi, marka hakkının korunması ve izinsiz marka
   kullanımına karşı başvurulabilecek hukuki yollar. 6769 sayılı Sınai Mülkiyet
   Kanunu kapsamında marka tescili, marka hakkına tecavüz, taklit ürünler,
