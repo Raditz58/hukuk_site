@@ -1,0 +1,75 @@
+{
+  "strip_items": [
+    {
+      "title": "Ticaret",
+      "subtitle": "Hukuku",
+      "icon": "scale",
+      "target": "Ticaret"
+    },
+    {
+      "title": "Şirketler",
+      "subtitle": "Hukuku",
+      "icon": "building",
+      "target": "Şirketler"
+    },
+    {
+      "title": "Fikrî ve Sınai Mülkiyet",
+      "subtitle": "Hukuku",
+      "icon": "shield",
+      "target": "Fikrî"
+    },
+    {
+      "title": "Sözleşmeler",
+      "subtitle": "Hukuku",
+      "icon": "document",
+      "target": "Sözleşmeler"
+    },
+    {
+      "title": "Tüketici",
+      "subtitle": "Hukuku",
+      "icon": "bag",
+      "target": "Tüketici"
+    },
+    {
+      "title": "Aile",
+      "subtitle": "Hukuku",
+      "icon": "users",
+      "target": "Aile"
+    },
+    {
+      "title": "Miras",
+      "subtitle": "Hukuku",
+      "icon": "scroll",
+      "target": "Miras"
+    },
+    {
+      "title": "Borçlar",
+      "subtitle": "Hukuku",
+      "icon": "handshake",
+      "target": "Borçlar"
+    }
+  ],
+  "values_items": [
+    {
+      "line1": "Profesyonel",
+      "line2": "Yaklaşım",
+      "icon": "gem"
+    },
+    {
+      "line1": "Stratejik",
+      "line2": "Danışmanlık",
+      "icon": "scale"
+    },
+    {
+      "line1": "Güvenilir",
+      "line2": "İş Ortağı",
+      "icon": "crown"
+    },
+    {
+      "line1": "Uluslararası",
+      "line2": "Deneyim",
+      "icon": "check_circle"
+    }
+  ],
+  "values_quote": "“Hukuki meselelerde doğru yol,\ndaima güçlü bir danışmanlıkla başlar.”"
+}

@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Av. Sümeyra Culfa Hukuk & Danışmanlık - Ticaret Hukuku, Şirketler Hukuku, Fikri Mülkiyet, Sözleşmeler, Otomotiv Hukuku ve Uyuşmazlık Çözümü alanlarında stratejik ve güvenilir hukuki danışmanlık.">
+  <meta name="description" content="Av. Sümeyra Culfa Hukuk & Danışmanlık - Ticaret Hukuku, Şirketler Hukuku, Fikrî ve Sınai Mülkiyet, Sözleşmeler, Tüketici, Aile, Miras ve Borçlar Hukuku alanlarında hukuki danışmanlık.">
   <title>Av. Sümeyra Culfa | Hukuk &amp; Danışmanlık</title>
-  
+
   <!-- Typography & Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
-  
+
   <!-- Styles -->
   <link rel="stylesheet" href="css/style.css">
 
@@ -28,7 +28,7 @@
       <a class="brand" href="#anasayfa">
         <span class="monogram">S<span style="font-size: 0.8em">C</span></span>
         <span class="brand-divider"></span>
-        <span class="brand-text">AV. SÜMEYRA CULFA<small>HUKUK &amp; DANIŞMANLIK</small></span>
+        <span class="brand-text" id="brand-text">AV. SÜMEYRA CULFA<small id="brand-subtitle">HUKUK &amp; DANIŞMANLIK</small></span>
       </a>
 
       <nav class="nav">
@@ -53,84 +53,53 @@
         <a href="#yayinlarimiz">Yayınlarımız</a>
         <a href="#makaleler">Makaleler</a>
         <a href="#iletisim">İletişim</a>
-        <a href="/admin/" style="font-size: 15px; color: var(--gold); margin-top: 20px;">Yönetim Paneli Girişi →</a>
       </nav>
     </div>
 
     <div class="hero-copy">
       <div class="rule"></div>
-      <h1>Hukukta Güven.<em>İş Dünyasında Değer.</em></h1>
+      <h1>Hukukta Güven.<em>Stratejik Yaklaşım.</em></h1>
     </div>
   </header>
 
   <!-- =========================================================================
-       STRIP - PRACTICE AREAS SUMMARY
+       STRIP - QUICK PRACTICE AREAS BAR (DYNAMIC VIA ADMIN)
        ========================================================================= -->
-  <section class="strip">
-    <div class="strip-item" onclick="selectServiceAndScroll('Ticaret Hukuku')">
-      <span class="line-icon">
-        <svg viewBox="0 0 32 32"><path d="M16 4v24M6 9h20M9 9 4 19h10L9 9Zm14 0-5 10h10L23 9ZM12 28h8"/></svg>
-      </span>
-      Ticaret<br>Hukuku
-    </div>
-    <div class="strip-item" onclick="selectServiceAndScroll('Şirketler Hukuku')">
-      <span class="line-icon">
-        <svg viewBox="0 0 32 32"><path d="M5 28h22M8 28V8h16v20M12 13h3m3 0h3m-9 5h3m3 0h3m-9 5h3m3 0h3M12 8V4h8v4"/></svg>
-      </span>
-      Şirketler<br>Hukuku
-    </div>
-    <div class="strip-item" onclick="selectServiceAndScroll('Fikri Mülkiyet Hukuku')">
-      <span class="line-icon">
-        <svg viewBox="0 0 32 32"><path d="m16 3 10 4v8c0 7-4 11-10 14C10 26 6 22 6 15V7l10-4Z M11 16l3 3 7-8"/></svg>
-      </span>
-      Fikri Mülkiyet<br>Hukuku
-    </div>
-    <div class="strip-item" onclick="selectServiceAndScroll('Sözleşmeler Hukuku')">
-      <span class="line-icon">
-        <svg viewBox="0 0 32 32"><path d="M8 4h12l5 5v19H8zM20 4v6h5M12 15h9m-9 5h9m-9 5h6"/></svg>
-      </span>
-      Sözleşmeler<br>Hukuku
-    </div>
-    <div class="strip-item" onclick="selectServiceAndScroll('Otomotiv Hukuku')">
-      <span class="line-icon">
-        <svg viewBox="0 0 32 32"><path d="M4 19h24l-2-8H8l-4 8Zm3 0v5h4v-5m10 0v5h4v-5M9 11l2-4h10l3 4"/></svg>
-      </span>
-      Otomotiv<br>Hukuku
-    </div>
-    <div class="strip-item" onclick="selectServiceAndScroll('Uyuşmazlık Çözümü')">
-      <span class="line-icon">
-        <svg viewBox="0 0 32 32"><path d="m4 12 12-7 12 7M6 13h20M8 13v12m5-12v12m6-12v12m5-12v12M5 27h22"/></svg>
-      </span>
-      Uyuşmazlık<br>Çözümü
-    </div>
+  <section class="strip" id="quick-strip">
+    <!-- Populated dynamically via js/main.js from content/sections.json -->
   </section>
 
   <!-- =========================================================================
        ABOUT SECTION
        ========================================================================= -->
   <section class="about" id="hakkimizda">
-    <div class="about-photo" role="img" aria-label="Av. Sümeyra Culfa"></div>
+    <div class="about-photo" role="img" aria-label="Av. Sümeyra Culfa">
+      <img class="about-photo-blur" id="about-image-blur" src="assets/images/avukat-sumeyra-culfa.jpg" alt="" aria-hidden="true">
+      <img class="about-photo-img" id="about-image" src="assets/images/avukat-sumeyra-culfa.jpg" alt="Av. Sümeyra Culfa">
+    </div>
     <div class="about-copy">
-      <div class="kicker">Hakkımızda</div>
-      <h2>Av. Sümeyra Culfa<em>Hukuk &amp; Danışmanlık</em></h2>
-      <p>Hukuk alanındaki deneyimim ve uluslararası bakış açım ile bireylerin ve kurumların yanında olarak, her durumda çözüm odaklı bir yaklaşım sunuyorum.</p>
-      <a class="btn dark-btn" href="#calisma-alanlari">Çalışma Alanlarımız&nbsp; →</a>
+      <div class="kicker" id="about-kicker">Hakkımızda</div>
+      <h2 id="about-heading">Av. Sümeyra Culfa<em>Hukuk &amp; Danışmanlık</em></h2>
+      <p id="about-text">Her hukuki meselenin kendine özgü koşulları ve ihtiyaçları bulunduğu anlayışıyla hareket edilmekte; hukuki süreçler, ilgili mevzuat ve somut olayın özellikleri çerçevesinde titizlikle değerlendirilmektedir.</p>
+      <a class="btn dark-btn" id="about-btn" href="#calisma-alanlari">Çalışma Alanlarımız&nbsp; →</a>
     </div>
   </section>
 
   <!-- =========================================================================
-       PRACTICE AREAS GRID (ÇALIŞMA ALANLARIMIZ)
+       PRACTICE AREAS CAROUSEL (ÇALIŞMA ALANLARIMIZ)
        ========================================================================= -->
   <section class="practice" id="calisma-alanlari">
-    <div class="section-title">ÇALIŞMA ALANLARIMIZ</div>
-    <div class="practice-grid" id="practice-grid">
-      <!-- Populated dynamically via js/main.js or fallback -->
-      <div class="practice-card" role="button" tabindex="0"><img src="assets/images/ticaret-hukuku.jpg" alt="Ticaret"><span>Ticaret<small>Hukuku</small></span></div>
-      <div class="practice-card" role="button" tabindex="0"><img src="assets/images/sirketler-hukuku.jpg" alt="Şirketler"><span>Şirketler<small>Hukuku</small></span></div>
-      <div class="practice-card" role="button" tabindex="0"><img src="assets/images/fikri-mulkiyet.jpg" alt="Fikri Mülkiyet"><span>Fikri Mülkiyet<small>Hukuku</small></span></div>
-      <div class="practice-card" role="button" tabindex="0"><img src="assets/images/sozlesmeler-hukuku.jpg" alt="Sözleşmeler"><span>Sözleşmeler<small>Hukuku</small></span></div>
-      <div class="practice-card" role="button" tabindex="0"><img src="assets/images/otomotiv-hukuku.jpg" alt="Otomotiv"><span>Otomotiv<small>Hukuku</small></span></div>
+    <div class="section-title" id="practices-section-title">ÇALIŞMA ALANLARIMIZ</div>
+    <div class="practice-carousel" id="practice-carousel">
+      <button class="carousel-btn prev" id="practice-prev" aria-label="Önceki çalışma alanları" type="button">‹</button>
+      <div class="practice-viewport" id="practice-viewport">
+        <div class="practice-grid" id="practice-grid">
+          <!-- Populated dynamically via js/main.js -->
+        </div>
+      </div>
+      <button class="carousel-btn next" id="practice-next" aria-label="Sonraki çalışma alanları" type="button">›</button>
     </div>
+    <div class="carousel-dots" id="practice-dots" aria-label="Çalışma alanları sayfaları"></div>
   </section>
 
   <!-- =========================================================================
@@ -138,46 +107,29 @@
        ========================================================================= -->
   <section class="publications" id="yayinlarimiz">
     <div class="pub-card">
-      <div class="pub-cover-box">
-        <div class="pub-cover-publisher" id="pub-cover-publisher">HUKUK YAYINLARI</div>
-        <div class="pub-cover-title" id="pub-cover-title">Anonim Şirketlerde Yönetim Kurulu Üyelerinin Hukuki Sorumluluğu</div>
-        <div class="pub-cover-authors" id="pub-cover-author">Av. Sümeyra Culfa</div>
+      <div class="pub-cover-wrap">
+        <div class="pub-cover-box" id="pub-cover-typographic">
+          <div class="pub-cover-publisher" id="pub-cover-publisher">ARİSTO YAYINLARI</div>
+          <div class="pub-cover-title" id="pub-cover-title">Aile Hukuku Bibliyografyası</div>
+          <div class="pub-cover-authors" id="pub-cover-author">Av. Ömer Özgür Ünlü &amp; Av. Sümeyra Culfa</div>
+        </div>
+        <img class="pub-cover-img" id="pub-cover-img" src="" alt="Yayın Kapak Görseli" style="display: none;">
       </div>
       <div class="pub-details">
         <div class="kicker" id="pub-badge">Yayınlarımız</div>
-        <h2 id="pub-title">Anonim Şirketlerde Yönetim Kurulu Üyelerinin Hukuki Sorumluluğu</h2>
-        <div class="pub-meta" id="pub-meta">2024 Baskı &nbsp;|&nbsp; Kapsamlı Başvuru Eseri</div>
-        <p id="pub-description">
-          Ticaret hukuku ve şirketler hukuku uygulamasında yönetim kurulu üyelerinin özen ve sadakat yükümlülükleri, sorumluluk rejimleri ve güncel içtihatları kapsamlı biçimde ele alan rehber çalışma.
-        </p>
-        <a class="btn dark-btn" id="pub-link" href="https://www.seckin.com.tr" target="_blank" rel="noopener noreferrer">Kitabı İncele / Satın Al&nbsp; →</a>
+        <h2 id="pub-title">Aile Hukuku Bibliyografyası</h2>
+        <div class="pub-meta" id="pub-meta">2024 Baskı</div>
+        <p id="pub-description"></p>
+        <a class="btn dark-btn" id="pub-link" href="https://www.aristoyayinevi.com/aile-hukuku-bibliyografyasi-aristo-yayinevi-omer-ozgur-unlu" target="_blank" rel="noopener noreferrer">Kitabı İncele / Satın Al&nbsp; →</a>
       </div>
     </div>
   </section>
 
   <!-- =========================================================================
-       VALUES STRIP
+       VALUES STRIP (DYNAMIC VIA ADMIN)
        ========================================================================= -->
-  <section class="values">
-    <div class="value">
-      <span class="line-icon"><svg viewBox="0 0 32 32"><path d="m16 3 12 7-12 19L4 10l12-7ZM4 10h24M10 10l6 19 6-19"/></svg></span>
-      Profesyonel<br>Yaklaşım
-    </div>
-    <div class="value">
-      <span class="line-icon"><svg viewBox="0 0 32 32"><path d="M16 4v24M6 9h20M9 9 4 19h10L9 9Zm14 0-5 10h10L23 9Z"/></svg></span>
-      Stratejik<br>Danışmanlık
-    </div>
-    <div class="value">
-      <span class="line-icon"><svg viewBox="0 0 32 32"><path d="m4 11 5-4 7 5 7-5 5 4-8 10-5-3-5 3-6-10Z"/></svg></span>
-      Güvenilir<br>İş Ortağı
-    </div>
-    <div class="value">
-      <span class="line-icon"><svg viewBox="0 0 32 32"><path d="M16 4a11 11 0 1 0 0 22 11 11 0 0 0 0-22ZM11 15l3 3 7-8"/></svg></span>
-      Uluslararası<br>Deneyim
-    </div>
-    <div class="value quote">
-      “Hukuki meselelerde doğru yol,<br>daima güçlü bir danışmanlıkla başlar.”
-    </div>
+  <section class="values" id="values-strip">
+    <!-- Populated dynamically via js/main.js from content/sections.json -->
   </section>
 
   <!-- =========================================================================
@@ -185,46 +137,32 @@
        ========================================================================= -->
   <section class="articles" id="makaleler">
     <div class="articles-intro">
-      <div class="kicker">Makaleler</div>
-      <h2>Güncel Hukuki<br>Değerlendirmeler</h2>
-      <p>Hukuk dünyasındaki gelişmeleri analiz ettiğimiz makalelerimizi inceleyin.</p>
-      <a class="all-link" href="#makaleler" onclick="openArticleModal(window.SITE_CONTENT.articles[0]); return false;">Tüm Makaleler&nbsp; →</a>
+      <div class="kicker" id="articles-kicker">Makaleler</div>
+      <h2 id="articles-title">Güncel Hukuki<br>Değerlendirmeler</h2>
+      <p id="articles-subtitle">Hukuk dünyasındaki gelişmeleri analiz ettiğimiz makalelerimizi inceleyin.</p>
+      <div class="articles-actions">
+        <a class="all-link" id="articles-all-link" href="#makaleler">Tüm Makaleler&nbsp; →</a>
+        <div class="articles-pager" id="articles-pager" style="display: none;">
+          <button type="button" class="articles-nav-btn" id="articles-prev" aria-label="Önceki makaleler">‹</button>
+          <button type="button" class="articles-nav-btn" id="articles-next" aria-label="Sonraki makaleler">›</button>
+        </div>
+      </div>
     </div>
 
     <!-- Dynamic Articles Container -->
-    <div id="articles-cards-container" style="display: contents;">
-      <article class="article">
-        <img src="assets/images/makale-fikri-mulkiyet.jpg" alt="Fikri Mülkiyet Hukukunda Yeni Düzenlemeler">
-        <div class="article-body">
-          <div class="date">10 Kasım 2025</div>
-          <h3>Fikri Mülkiyet Hukukunda Yeni Düzenlemeler</h3>
-        </div>
-      </article>
-      <article class="article">
-        <img src="assets/images/makale-otomotiv.jpg" alt="Otomotiv Sektöründe Hukuki Riskler ve Çözüm Önerileri">
-        <div class="article-body">
-          <div class="date">28 Ekim 2025</div>
-          <h3>Otomotiv Sektöründe Hukuki Riskler ve Çözüm Önerileri</h3>
-        </div>
-      </article>
-      <article class="article">
-        <img src="assets/images/makale-ticaret.jpg" alt="Ticaret Hukukunda Sözleşme Yönetimi ve Riskler">
-        <div class="article-body">
-          <div class="date">15 Ekim 2025</div>
-          <h3>Ticaret Hukukunda Sözleşme Yönetimi ve Riskler</h3>
-        </div>
-      </article>
+    <div id="articles-cards-container" class="articles-cards-grid">
+      <!-- Populated dynamically via js/main.js -->
     </div>
   </section>
 
   <!-- =========================================================================
-       CONTACT SECTION (İLETİŞİM - TELEFON & E-POSTA)
+       CONTACT SECTION (TELEFON, E-POSTA, OFİS ADRESİ & SOSYAL MEDYA)
        ========================================================================= -->
   <section class="contact" id="iletisim">
     <div class="contact-layout">
       <div class="contact-title-box">
-        <div class="kicker">İletişim</div>
-        <h2>Bizimle İletişime Geçin</h2>
+        <div class="kicker" id="contact-kicker">İletişim</div>
+        <h2 id="contact-title">Bizimle İletişime Geçin</h2>
       </div>
 
       <div class="contact-info">
@@ -236,7 +174,7 @@
           </div>
           <div class="contact-card-text">
             <small>Telefon</small>
-            <a href="tel:+902125550000" class="data-phone">+90 212 555 00 00</a>
+            <a href="tel:+905550371847" class="data-phone">+90 555 037 18 47</a>
           </div>
         </div>
 
@@ -249,9 +187,39 @@
           </div>
           <div class="contact-card-text">
             <small>E-Posta</small>
-            <a href="mailto:info@sumeyraculfa.com" class="data-email">info@sumeyraculfa.com</a>
+            <a href="mailto:av.sumeyraculfa@gmail.com" class="data-email">av.sumeyraculfa@gmail.com</a>
           </div>
         </div>
+
+        <div class="contact-card contact-card-address">
+          <div class="contact-card-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+          </div>
+          <div class="contact-card-text">
+            <small>Ofis Adresi</small>
+            <a href="https://www.google.com/maps/search/?api=1&query=MERKEZ+MAH.+S%C4%B0LAH%C5%9E%C3%96R+CAD.+NO+42+1+Plaza+Cubes+%C5%9E%C4%B0%C5%9EL%C4%B0+%C4%B0STANBUL" target="_blank" rel="noopener noreferrer" class="data-address data-address-link">MERKEZ MAH. SİLAHŞÖR CAD. NO :42 / 1 Plaza Cubes ŞİŞLİ / İSTANBUL</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-socials">
+        <a class="social-pill data-linkedin" href="https://www.linkedin.com/in/av-s%C3%BCmeyra-culfa-102729200" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+          </svg>
+          <span>LinkedIn</span>
+        </a>
+        <a class="social-pill data-instagram" href="https://www.instagram.com/hukuk.yargitay?avpt=Z3I3eGdleHgxNzRl&utm_source=qr" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+          <span>Instagram</span>
+        </a>
       </div>
     </div>
   </section>
@@ -260,23 +228,22 @@
        FOOTER
        ========================================================================= -->
   <footer class="footer">
-    <div>Av. Sümeyra Culfa&nbsp;&nbsp; | &nbsp;&nbsp;Hukuk &amp; Danışmanlık</div>
+    <div id="footer-text">Av. Sümeyra Culfa&nbsp;&nbsp; | &nbsp;&nbsp;Hukuk &amp; Danışmanlık</div>
     <div class="footer-links">
-      <a href="#iletisim">Gizlilik Politikası</a>
-      <a href="#iletisim">KVKK Aydınlatma Metni</a>
+      <a href="#gizlilik" id="footer-privacy-link">Gizlilik Politikası</a>
+      <a href="#kvkk" id="footer-kvkk-link">KVKK Aydınlatma Metni</a>
       <a href="#anasayfa">Site Haritası</a>
-      <a href="/admin/" style="color: var(--gold);">Yönetici Girişi (CMS)</a>
     </div>
     <div class="socials">
-      <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
-      <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">◎</a>
+      <a class="data-linkedin" href="https://www.linkedin.com/in/av-s%C3%BCmeyra-culfa-102729200" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+      <a class="data-instagram" href="https://www.instagram.com/hukuk.yargitay?avpt=Z3I3eGdleHgxNzRl&utm_source=qr" target="_blank" rel="noopener noreferrer" aria-label="Instagram">◎</a>
     </div>
   </footer>
 
 </div>
 
 <!-- =========================================================================
-     MODAL OVERLAY (FOR ARTICLES & PRACTICE DETAIL READING)
+     MODAL OVERLAY (FOR ARTICLES, ALL ARTICLES LIST, PRACTICES & LEGAL TEXTS)
      ========================================================================= -->
 <div class="modal-overlay" id="modal-overlay" role="dialog" aria-modal="true">
   <div class="modal-card">

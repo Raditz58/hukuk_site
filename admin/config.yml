@@ -23,11 +23,15 @@ collections:
       preview: true
     fields:
       - { label: "Makale Başlığı", name: "title", widget: "string" }
-      - { label: "Yayın Tarihi", name: "date", widget: "string", hint: "Örnek: 10 Kasım 2025" }
-      - { label: "Kategori", name: "category", widget: "select", options: ["Fikri Mülkiyet Hukuku", "Ticaret Hukuku", "Şirketler Hukuku", "Sözleşmeler Hukuku", "Otomotiv Hukuku", "Uyuşmazlık Çözümü", "Genel Hukuk"], default: "Ticaret Hukuku" }
+      - { label: "Yayın Tarihi", name: "date", widget: "string", hint: "Örnek: 20 Kasım 2026" }
+      - { label: "Sıralama (Opsiyonel)", name: "order", widget: "number", value_type: "int", required: false, hint: "Küçük sayı en önce görünür (boş bırakılırsa tarihe göre sıralanır)" }
+      - { label: "Kategori", name: "category", widget: "select", options: ["Genel Hukuk", "Ticaret Hukuku", "Şirketler Hukuku", "Fikrî ve Sınai Mülkiyet Hukuku", "Sözleşmeler Hukuku", "Tüketici Hukuku", "Aile Hukuku", "Miras Hukuku", "Borçlar Hukuku", "Otomotiv Hukuku", "Uyuşmazlık Çözümü"], default: "Genel Hukuk" }
       - { label: "Kapak Görseli", name: "coverImage", widget: "image", default: "/assets/images/makale-ticaret.jpg" }
-      - { label: "Kısa Özet (Ana Sayfa İçin)", name: "summary", widget: "text" }
-      - { label: "Makale Metni (Zengin Metin)", name: "body", widget: "markdown" }
+      - { label: "Orijinal PDF Linki (URL)", name: "pdfLink", widget: "string", required: false, hint: "Örnek: https://... (Tıklandığında orijinal PDF sayfasına gider)" }
+      - { label: "veya PDF Dosyası Yükle", name: "pdfFile", widget: "file", required: false, hint: "Doğrudan bilgisayarınızdan PDF yüklemek için kullanabilirsiniz" }
+      - { label: "Tıklanınca Doğrudan PDF Linkini Aç", name: "directPdf", widget: "boolean", default: true, required: false, hint: "Açıkken PDF linki girilmişse makaleye tıklayınca doğrudan PDF linki yeni sekmede açılır." }
+      - { label: "Kısa Özet (Ana Sayfa İçin)", name: "summary", widget: "text", required: false }
+      - { label: "Makale Metni (Zengin Metin)", name: "body", widget: "markdown", required: false }
 
   # -------------------------------------------------------------
   # ÇALIŞMA ALANLARI (PRACTICE AREAS)
@@ -49,31 +53,101 @@ collections:
       - { label: "Hizmet Kapsamı / Maddeler", name: "services", widget: "list", field: { label: "Hizmet Kalemi", name: "item", widget: "string" } }
 
   # -------------------------------------------------------------
-  # GENEL SİTE AYARLARI, İLETİŞİM & YAYINLAR
+  # SİTE AYARLARI, BÖLÜMLER, İLETİŞİM & YAYINLAR
   # -------------------------------------------------------------
   - name: "ayarlar"
-    label: "Site Ayarları & İletişim"
+    label: "Site Ayarları & İçerik Yönetimi"
     delete: false
     files:
       - name: "genel"
-        label: "İletişim & Büro Bilgileri"
+        label: "1. Genel Bilgiler, İletişim, Yayınlar & Görseller"
         file: "content/settings.json"
         format: "json"
         fields:
-          - { label: "Büro / Avukat Adı", name: "lawyer_name", widget: "string", default: "Av. Sümeyra Culfa" }
-          - { label: "Ünvan", name: "lawyer_title", widget: "string", default: "HUKUK & DANIŞMANLIK" }
-          - { label: "Telefon", name: "phone", widget: "string", default: "+90 212 555 00 00" }
-          - { label: "E-Posta", name: "email", widget: "string", default: "info@sumeyraculfa.com" }
-          - { label: "Adres / Konum", name: "address", widget: "string", default: "İstanbul, Türkiye" }
-          - { label: "Hero Başlık", name: "hero_headline", widget: "string", default: "Hukukta Güven." }
-          - { label: "Hero İkinci Satır", name: "hero_subheadline", widget: "string", default: "İş Dünyasında Değer." }
-          - { label: "Hakkımızda Metni", name: "about_text", widget: "text", default: "Hukuk alanındaki deneyimim ve uluslararası bakış açım ile bireylerin ve kurumların yanında olarak, her durumda çözüm odaklı bir yaklaşım sunuyorum." }
+          - { label: "Büro / Avukat Adı (Üst Menü & Marka)", name: "lawyer_name", widget: "string", default: "Av. Sümeyra Culfa" }
+          - { label: "Ünvan (Üst Menü Alt Yazı)", name: "lawyer_title", widget: "string", default: "HUKUK & DANIŞMANLIK" }
+          - { label: "Hero Başlık (1. Satır)", name: "hero_headline", widget: "string", default: "Hukukta Güven." }
+          - { label: "Hero İkinci Satır", name: "hero_subheadline", widget: "string", default: "Stratejik Yaklaşım." }
+          - { label: "Hero Arka Plan Görseli", name: "hero_image", widget: "image", default: "/assets/images/hero-bg.jpg", required: false }
+          - { label: "Hakkımızda Üst Etiketi", name: "about_kicker", widget: "string", default: "Hakkımızda" }
+          - { label: "Hakkımızda Ana Başlık", name: "about_title", widget: "string", default: "Av. Sümeyra Culfa" }
+          - { label: "Hakkımızda Alt Başlık", name: "about_subtitle", widget: "string", default: "Hukuk & Danışmanlık" }
+          - { label: "Hakkımızda Görseli", name: "about_image", widget: "image", default: "/assets/images/avukat-sumeyra-culfa.jpg", required: false }
+          - { label: "Hakkımızda Metni", name: "about_text", widget: "text" }
+          - { label: "Hakkımızda Buton Metni", name: "about_button_text", widget: "string", default: "Çalışma Alanlarımız" }
+          - { label: "Çalışma Alanları Bölüm Başlığı", name: "practices_section_title", widget: "string", default: "ÇALIŞMA ALANLARIMIZ" }
+          - { label: "Telefon", name: "phone", widget: "string" }
+          - { label: "E-Posta", name: "email", widget: "string" }
+          - { label: "Ofis Adresi", name: "address", widget: "text", default: "MERKEZ MAH. SİLAHŞÖR CAD. NO :42 / 1 Plaza Cubes ŞİŞLİ / İSTANBUL" }
+          - { label: "Google Haritalar Linki (Opsiyonel)", name: "address_map_url", widget: "string", required: false, hint: "Boş bırakılırsa adrese göre otomatik Google Haritalar linki oluşturulur." }
+          - { label: "LinkedIn URL", name: "social_linkedin", widget: "string", required: false }
+          - { label: "Instagram URL", name: "social_instagram", widget: "string", required: false }
           - { label: "Yayın Rozeti / Kicker", name: "publication_badge", widget: "string", default: "Yayınlarımız" }
-          - { label: "Kitap / Eser Başlığı", name: "publication_title", widget: "string", default: "Anonim Şirketlerde Yönetim Kurulu Üyelerinin Hukuki Sorumluluğu" }
-          - { label: "Yayınevi", name: "publication_publisher", widget: "string", default: "HUKUK YAYINLARI" }
-          - { label: "Yazar(lar)", name: "publication_author", widget: "string", default: "Av. Sümeyra Culfa" }
-          - { label: "Yayın Bilgisi (Yıl / Baskı)", name: "publication_meta", widget: "string", default: "2024 Baskı | Kapsamlı Başvuru Eseri" }
-          - { label: "Kitap Tanıtımı / Açıklama", name: "publication_description", widget: "text", default: "Ticaret hukuku ve şirketler hukuku uygulamasında yönetim kurulu üyelerinin özen ve sadakat yükümlülükleri, sorumluluk rejimleri ve güncel içtihatları kapsamlı biçimde ele alan rehber çalışma." }
-          - { label: "Kitap Satış / İnceleme Linki", name: "publication_link", widget: "string", default: "https://www.seckin.com.tr" }
-          - { label: "LinkedIn URL", name: "social_linkedin", widget: "string", default: "https://linkedin.com" }
-          - { label: "Instagram URL", name: "social_instagram", widget: "string", default: "https://instagram.com" }
+          - { label: "Kitap / Eser Başlığı", name: "publication_title", widget: "string" }
+          - { label: "Yayınevi", name: "publication_publisher", widget: "string" }
+          - { label: "Yazar(lar)", name: "publication_author", widget: "string" }
+          - { label: "Yayın Bilgisi (Yıl / Baskı)", name: "publication_meta", widget: "string" }
+          - { label: "Kitap Tanıtımı / Açıklama", name: "publication_description", widget: "text" }
+          - { label: "Kitap Satış / İnceleme Linki", name: "publication_link", widget: "string" }
+          - { label: "Kitap Buton Metni", name: "publication_button_text", widget: "string", default: "Kitabı İncele / Satın Al" }
+          - { label: "Kitap Kapak Görseli (Opsiyonel)", name: "publication_image", widget: "image", required: false, hint: "Görsel eklerseniz kitap kapağı olarak gösterilir; boş bırakılırsa özel tasarımlı kapak kutusu görünür." }
+          - { label: "Makaleler Üst Etiketi", name: "articles_kicker", widget: "string", default: "Makaleler" }
+          - { label: "Makaleler Bölüm Başlığı", name: "articles_title", widget: "string", default: "Güncel Hukuki Değerlendirmeler" }
+          - { label: "Makaleler Bölüm Açıklaması", name: "articles_subtitle", widget: "text", default: "Hukuk dünyasındaki gelişmeleri analiz ettiğimiz makalelerimizi inceleyin." }
+          - { label: "Tüm Makaleler Buton Metni", name: "articles_all_link_text", widget: "string", default: "Tüm Makaleler" }
+          - { label: "İletişim Üst Etiketi", name: "contact_kicker", widget: "string", default: "İletişim" }
+          - { label: "İletişim Bölüm Başlığı", name: "contact_title", widget: "string", default: "Bizimle İletişime Geçin" }
+          - { label: "Alt Bilgi (Footer) Metni", name: "footer_text", widget: "string", default: "Av. Sümeyra Culfa | Hukuk & Danışmanlık" }
+          - { label: "Gizlilik Politikası Başlığı", name: "privacy_title", widget: "string", default: "Gizlilik Politikası", required: false }
+          - { label: "Gizlilik Politikası Metni", name: "privacy_text", widget: "markdown", required: false }
+          - { label: "KVKK Aydınlatma Metni Başlığı", name: "kvkk_title", widget: "string", default: "KVKK Aydınlatma Metni", required: false }
+          - { label: "KVKK Aydınlatma Metni İçeriği", name: "kvkk_text", widget: "markdown", required: false }
+
+      - name: "serit_ve_degerler"
+        label: "2. Header Altı Şerit & Değerler Bölümü"
+        file: "content/sections.json"
+        format: "json"
+        fields:
+          - label: "Header Altı Hızlı Erişim Şeridi"
+            name: "strip_items"
+            widget: "list"
+            summary: "{{fields.title}} {{fields.subtitle}}"
+            fields:
+              - { label: "Ana Başlık (1. Satır)", name: "title", widget: "string" }
+              - { label: "Alt Başlık (2. Satır)", name: "subtitle", widget: "string", default: "Hukuku" }
+              - label: "İkon"
+                name: "icon"
+                widget: "select"
+                default: "scale"
+                options:
+                  - { label: "Adalet Terazisi (Ticaret / Hukuk)", value: "scale" }
+                  - { label: "Kurumsal Bina (Şirketler)", value: "building" }
+                  - { label: "Kalkan & Onay (Fikri Mülkiyet)", value: "shield" }
+                  - { label: "Sözleşme / Belge", value: "document" }
+                  - { label: "Alışveriş Çantası (Tüketici)", value: "bag" }
+                  - { label: "Aile / Kişiler (Aile)", value: "users" }
+                  - { label: "Parşömen / Belge (Miras)", value: "scroll" }
+                  - { label: "El Sıkışma (Borçlar)", value: "handshake" }
+                  - { label: "Adliye Sütunları (Uyuşmazlık)", value: "landmark" }
+                  - { label: "Otomobil (Otomotiv)", value: "car" }
+                  - { label: "İş Çantası (Danışmanlık)", value: "briefcase" }
+              - { label: "Açılacak Çalışma Alanı Anahtar Kelimesi", name: "target", widget: "string", hint: "Tıklandığında ilgili çalışma alanı penceresini açar (örnek: Ticaret, Şirketler, Aile)" }
+          - label: "Değerler Şeridi Maddeleri"
+            name: "values_items"
+            widget: "list"
+            summary: "{{fields.line1}} {{fields.line2}}"
+            fields:
+              - { label: "1. Satır", name: "line1", widget: "string" }
+              - { label: "2. Satır", name: "line2", widget: "string" }
+              - label: "İkon"
+                name: "icon"
+                widget: "select"
+                default: "gem"
+                options:
+                  - { label: "Elmas (Profesyonel)", value: "gem" }
+                  - { label: "Terazi (Stratejik)", value: "scale" }
+                  - { label: "Taç (Güvenilir)", value: "crown" }
+                  - { label: "Onay Çemberi (Deneyim)", value: "check_circle" }
+                  - { label: "Kalkan", value: "shield" }
+                  - { label: "Adliye", value: "landmark" }
+          - { label: "Değerler Şeridi Özlü Söz (Alıntı)", name: "values_quote", widget: "text", default: "“Hukuki meselelerde doğru yol,\ndaima güçlü bir danışmanlıkla başlar.”" }
