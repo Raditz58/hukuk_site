@@ -318,6 +318,11 @@ window.SITE_CONTENT = {
     ['admin', 'content', 'css', 'js'].forEach(item => {
         if (fs.existsSync(item)) copyRecursiveSync(item, path.join(distDir, item));
     });
+    fs.readdirSync('.').forEach(fn => {
+        if (/^google[a-z0-9]+\.html$/i.test(fn)) {
+            fs.copyFileSync(fn, path.join(distDir, fn));
+        }
+    });
     if (fs.existsSync('assets')) {
         fs.readdirSync('assets').forEach(sub => {
             if (sub !== 'images') {
