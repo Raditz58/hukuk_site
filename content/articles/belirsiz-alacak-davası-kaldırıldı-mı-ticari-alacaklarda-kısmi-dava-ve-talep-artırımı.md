@@ -1,7 +1,7 @@
 ---
 title: Belirsiz Alacak Davası Kaldırıldı mı? Ticari Alacaklarda Kısmi Dava ve
   Talep Artırımı
-date: 20 MAYIS 2026
+date: 10 KASIM 2026
 order: 8
 category: Ticaret Hukuku
 coverImage: /assets/images/dinero777-ai-generated-8947215_1920.jpg
