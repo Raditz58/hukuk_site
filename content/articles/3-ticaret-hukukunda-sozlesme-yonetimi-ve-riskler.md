@@ -28,12 +28,8 @@ TBK'nın 179. maddesi kapsamında üç farklı durum söz konusu olabilir:
 
 * **İfa etmeme cezai şartı:**
 
-   
-
   Borcun hiç veya gereği gibi yerine getirilmemesi hâlinde uygulanır. Kural olarak alacaklı, aksi kararlaştırılmadıkça ya borcun ifasını ya da cezai şartın ödenmesini talep edebilir.
 * **Gecikme cezai şartı:**
-
-   
 
   Borcun kararlaştırılan zamanda yerine getirilmemesi hâlinde uygulanır. Alacaklı, kural olarak hem asıl borcun ifasını hem de gecikme cezasını isteyebilir.
 * **Dönme cezası:**
@@ -131,6 +127,6 @@ Bu nedenle ticari sözleşmeler hazırlanırken standart hükümlerle yetinilmem
 
 * 6098 sayılı Türk Borçlar Kanunu, m. 26, 27, 112, 117, 136, 137, 138 ve 179-182.
 * 6102 sayılı Türk Ticaret Kanunu, m. 18 ve 22.
-* Yargıtay Hukuk Genel Kurulu, E. 2017/90, K. 2018/1259, T. 27.06.2018.
-* Yargıtay Hukuk Genel Kurulu, E. 2017/943, K. 2021/984.
-* Yargıtay 11. Hukuk Dairesi, E. 2023/5234, K. 2024/8471.
+* [Yargıtay Hukuk Genel Kurulu, E. 2017/90, K. 2018/1259, T. 27.06.2018.](https://karararama.yargitay.gov.tr/kararlar/6b512f88-2dfd-4ae5-9bc7-cb0834f98273?from=%2F%3Fdaire%3Db1c3cd06-182e-4021-81b6-d6f5159d14bc%26eyMin%3D2017%26esMin%3D90%23result-6b512f88-2dfd-4ae5-9bc7-cb0834f98273)
+* [Yargıtay Hukuk Genel Kurulu, E. 2017/943, K. 2021/984.](https://karararama.yargitay.gov.tr/kararlar/d64f2452-9744-4648-8f55-3677a1cdf862?from=%2F%3Fdaire%3Db1c3cd06-182e-4021-81b6-d6f5159d14bc%26eyMin%3D2017%26esMin%3D943%23result-d64f2452-9744-4648-8f55-3677a1cdf862)
+* [Yargıtay 11. Hukuk Dairesi, E. 2023/5234, K. 2024/8471.](https://karararama.yargitay.gov.tr/kararlar/d70319c4-deaf-44b1-9b60-ed076822ce96?from=%2F%3Fdaire%3D0c64b2fe-e23c-436f-a709-045812a6a3dd%26eyMin%3D2023%26esMin%3D5234%23result-d70319c4-deaf-44b1-9b60-ed076822ce96)
