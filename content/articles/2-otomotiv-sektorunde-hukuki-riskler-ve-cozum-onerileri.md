@@ -99,7 +99,7 @@ karar verebilir.
 
 İhtiyati tedbir, yargılama sonuçlanıncaya kadar marka hakkının korunması ve ihlalin büyümesinin önlenmesi bakımından önemli bir hukuki araçtır.
 
-##### 4.3. Maddi ve manevi tazminat
+##### **4.3. Maddi ve manevi tazminat**
 
 Marka hakkına tecavüz nedeniyle zarara uğrayan hak sahibi, SMK'nın 149 ve 150. maddeleri kapsamında maddi ve manevi tazminat talep edebilir.
 
@@ -113,7 +113,7 @@ Tazminatın belirlenmesinde markanın ekonomik değeri, ihlalin niteliği ve kap
 
 Ayrıca taklit veya izinsiz kullanım sonucunda markanın itibarı zarar görmüşse bu zarar için de ayrıca tazminat talep edilebilir.
 
-##### 4.4. Cezai başvuru yolu
+##### **4.4. Cezai başvuru yolu**
 
 Marka hakkına yönelik bazı ihlaller, SMK'nın 30. maddesi kapsamında suç olarak düzenlenmiştir.
 
@@ -125,7 +125,7 @@ Ayrıca marka koruması olduğunu belirten işaretin mal veya ambalaj üzerinden
 
 Her marka hakkı ihlalinin suç oluşturmadığı, cezai sorumluluk için ilgili suçun kanuni unsurlarının gerçekleşmesi gerektiği de unutulmamalıdır.
 
-###### 5. Marka Hakkına Tecavüz Hâlinde Deliller ve Yetkili Mahkeme
+###### **5. Marka Hakkına Tecavüz Hâlinde Deliller ve Yetkili Mahkeme**
 
 Marka hakkına tecavüz iddiasında bulunulması kadar, ihlalin doğru ve yeterli delillerle ortaya konulması da önemlidir.
 
@@ -135,7 +135,7 @@ SMK'nın 156. maddesi uyarınca marka hakkına tecavüzden kaynaklanan hukuk dav
 
 Hukuk davalarında yetkili mahkeme ise marka sahibinin yerleşim yeri veya hukuka aykırı fiilin gerçekleştiği ya da etkilerinin görüldüğü yer mahkemesidir.
 
-###### 6. Tescilsiz Markalar da Korunabilir mi?
+###### **6. Tescilsiz Markalar da Korunabilir mi?**
 
 Marka hukukunda tescil ilkesi esas olmakla birlikte, tescilsiz kullanılan işaretlerin hiçbir hukuki korumadan yararlanamayacağı söylenemez.
 
@@ -147,7 +147,7 @@ Ancak tescilsiz işaretlere dayalı koruma, tescilli marka sahibinin SMK'dan do�
 
 Nitekim Yargıtay Hukuk Genel Kurulunun 08.10.2025 tarihli, 2024/307 E. ve 2025/609 K. sayılı kararında, tescilsiz işaretin önceki kullanıma dayalı hak oluşturabilmesi bakımından markasal kullanımın önemi değerlendirilmiştir.
 
-###### Sonuç ve Değerlendirme
+###### **Sonuç ve Değerlendirme**
 
 Marka tescili, işletmenin ticari kimliğini, itibarını ve ekonomik değerini koruyan önemli bir hukuki güvencedir. Ancak etkili marka koruması yalnızca tescil işleminin tamamlanmasıyla sınırlı değildir. Markanın doğru mal ve hizmetler bakımından tescil edilmesi, ciddi biçimde kullanılması, yenileme sürelerinin takip edilmesi ve olası ihlallerin düzenli olarak izlenmesi gerekir.
 
@@ -155,7 +155,7 @@ Marka hakkına tecavüz hâlinde ise ihlalin niteliğine göre tespit, önleme, 
 
 Sonuç olarak marka tescili, yalnızca bugünkü ticari faaliyetleri güvence altına alan bir işlem değil; işletmenin gelecekteki yatırımlarını, rekabet gücünü ve marka değerini korumaya yönelik stratejik bir adımdır. Marka hakkının etkin korunması, doğru tescil ve zamanında hukuki müdahaleyle mümkündür.
 
-##### Hukuki Dayanaklar ve Kaynakça
+##### **Hukuki Dayanaklar ve Kaynakça**
 
 * 6769 sayılı Sınai Mülkiyet Kanunu, m. 4, 6, 7, 9, 11, 23, 29, 30, 148-151, 156, 157 ve 159.
 * 6102 sayılı Türk Ticaret Kanunu, m. 54-63.
