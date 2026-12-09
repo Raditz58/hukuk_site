@@ -105,8 +105,6 @@ Genelge kapsamında iki ayrı uyum süresi öngörülmüştür:
 
 * **Bir yıllık süre:**
 
-   
-
   Kamu kurum ve kuruluşları, üniversiteler, belediyeler, kamu iktisadi teşebbüsleri, bankalar, özel hastaneler, belirli özel öğretim kurumları, yolcu taşımacılığı yapan özel kuruluşlar, A Grubu seyahat acenteleri ve 200.000'in üzerinde abonesi bulunan elektronik haberleşme işletmecileri, web sitelerini ve mobil uygulamalarını 21 Haziran 2026 tarihine kadar erişilebilir hâle getirmelidir.
 * **İki yıllık süre:**
 
@@ -143,9 +141,9 @@ Bu nedenle e-ticaret siteleri ve dijital platformlar bakımından hukuki uyum, t
 
 * 6698 sayılı Kişisel Verilerin Korunması Kanunu.
 * 6502 sayılı Tüketicinin Korunması Hakkında Kanun.
-* 6563 sayılı Elektronik Ticaretin Düzenlenmesi Hakkında Kanun.
+* [6563 sayılı Elektronik Ticaretin Düzenlenmesi Hakkında Kanun.](https://ticaret.gov.tr/ic-ticaret/elektronik-ticaret/mevzuat)
 * Mesafeli Sözleşmeler Yönetmeliği.
 * Elektronik Ticaret Aracı Hizmet Sağlayıcı ve Elektronik Ticaret Hizmet Sağlayıcılar Hakkında Yönetmelik.
 * 5378 sayılı Engelliler Hakkında Kanun.
-* 2025/10 sayılı Web Siteleri ve Mobil Uygulamaların Erişilebilirliği Konulu Cumhurbaşkanlığı Genelgesi.
+* [2025/10 sayılı Web Siteleri ve Mobil Uygulamaların Erişilebilirliği Konulu Cumhurbaşkanlığı Genelgesi.](https://www.aile.tr/media/219872/web_siteleri_ve_mobil_uygulamalarin_erisilebilirligi_hakkinda_genelge.pdf)
 * Kişisel Verileri Koruma Kurumu, Çerez Uygulamaları Hakkında Rehber, Temmuz 2025.
