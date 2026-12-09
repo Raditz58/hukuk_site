@@ -33,22 +33,14 @@ Marka tescilinin başlıca avantajları şunlardır:
 
 * **Hukuki koruma:**
 
-   
-
   Marka sahibi, tescil kapsamındaki mal ve hizmetler bakımından aynı veya benzer işaretlerin kanunda belirtilen koşullara aykırı kullanımını engelleyebilir.
 * **Ticari itibarın korunması:**
-
-   
 
   Taklit ürünlerin ve izinsiz marka kullanımlarının tüketicilerde yaratabileceği yanlış algının önüne geçilmesine yardımcı olur.
 * **Hak sahipliğinin ispatı:**
 
-   
-
   Markanın kimin adına ve hangi mal veya hizmetler bakımından tescil edildiğini sicil kayıtlarıyla ortaya koyar.
 * **Ekonomik değer:**
-
-   
 
   Marka hakkı devredilebilir, lisans sözleşmesine konu edilebilir, rehnedilebilir ve teminat olarak gösterilebilir (SMK m. 148).
 
@@ -167,4 +159,4 @@ Sonuç olarak marka tescili, yalnızca bugünkü ticari faaliyetleri güvence al
 
 * 6769 sayılı Sınai Mülkiyet Kanunu, m. 4, 6, 7, 9, 11, 23, 29, 30, 148-151, 156, 157 ve 159.
 * 6102 sayılı Türk Ticaret Kanunu, m. 54-63.
-* Yargıtay Hukuk Genel Kurulu, 08.10.2025 tarihli, 2024/307 E., 2025/609 K.
+* [Yargıtay Hukuk Genel Kurulu, 08.10.2025 tarihli, 2024/307 E., 2025/609 K.](https://karararama.yargitay.gov.tr/kararlar/9691612b-9a35-480b-82bd-3909074ead42?q=2025%2F609&from=%2F%3Fq%3D2025%252F609%26daire%3Db1c3cd06-182e-4021-81b6-d6f5159d14bc%26eyMin%3D2024%26esMin%3D307%23result-9691612b-9a35-480b-82bd-3909074ead42)
