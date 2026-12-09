@@ -118,8 +118,7 @@ Bu nedenle nafaka uyuşmazlıklarında yalnızca güncel haberleri veya açıkla
 **Hukuki Dayanak ve Kaynaklar**
 
 * 4721 sayılı Türk Medeni Kanunu m. 175, 176 ve 182.
-* Anayasa Mahkemesi, 04.06.2026, E.2025/156, K.2026/131.
-* , E.2025/156, K.2026/131.
-* Yargıtay 2. Hukuk Dairesi, 05.11.2025, E.2025/2612, K.2025/9515.
-* Yargıtay 2. Hukuk Dairesi, 05.06.2024, E.2023/6583, K.2024/4269.
+* [Anayasa Mahkemesi, 04.06.2026, E.2025/156, K.2026/131.](https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/NormDenetimi?id=a2JiOjY1YTBkZDRlLTgzMzYtMDMyZi03MmVkLTA1MGVlY2FlNjc4Mg&type=NormDenetimi)
+* [Yargıtay 2. Hukuk Dairesi, 05.11.2025, E.2025/2612, K.2025/9515.](https://karararama.yargitay.gov.tr/kararlar/1ba3fd67-5ec5-4919-8eab-28f0c401636e?from=%2F%3Fdaire%3D65601b7d-cd48-4f12-8efe-3631ed89e313%26eyMin%3D2025%26esMin%3D2612%23result-1ba3fd67-5ec5-4919-8eab-28f0c401636e)
+* [Yargıtay 2. Hukuk Dairesi, 05.06.2024, E.2023/6583, K.2024/4269.](https://karararama.yargitay.gov.tr/kararlar/72fe25ef-bc95-4303-9c8b-66ae6eaede62?from=%2F%3Fdaire%3D65601b7d-cd48-4f12-8efe-3631ed89e313%26eyMin%3D2023%26esMin%3D6583%23result-72fe25ef-bc95-4303-9c8b-66ae6eaede62)
 * Türkiye İstatistik Kurumu (TÜİK), TÜFE ve Yİ-ÜFE verileri.
