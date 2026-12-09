@@ -67,9 +67,7 @@ Böylece önceki uygulamada kısmi dava yoluyla talep edilmeyen bakiye alacağı
 
 İki dava türü arasındaki eski hukuki ayrımın ve yeni düzenlemenin sonuçlarının anlaşılması bakımından aşağıdaki karşılaştırma önem taşır:
 
-![](/assets/images/ekran-resmi-2026-12-09-20.38.00.png)
-
-
+![](/assets/images/image_6d498bef.jpg)
 
 Burada dikkat edilmesi gereken husus, yeni düzenlemenin kısmi davanın hukuki niteliğini tamamen değiştirmemesidir. Kısmi dava yine bölünebilir bir talebin yalnızca bir bölümünün dava konusu yapılmasına dayanır. Ancak yeni fıkra, talep edilmeyen bakiye alacağın aynı davada artırılmasına ilişkin daha güçlü bir imkân sağlamaktadır.
 
@@ -146,11 +144,7 @@ Doğru dava stratejisi, yalnızca alacağın mahkeme önüne taşınmasını de�
 * 6098 sayılı Türk Borçlar Kanunu m. 146, 154, 156, 158, 159.
 * 492 sayılı Harçlar Kanunu m. 28, 30 ve 32.
 * 7589 sayılı Yargının Etkin ve Verimli İşlemesine Yönelik Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun m. 19, 20, geçici m. 1/10.
-*   [Yargıtay Hukuk Genel Kurulu, 20.05.2026, E. 2025/249, K. 2026/335.](https://karararama.yargitay.gov.tr/kararlar/754b63c7-737e-4dd1-a587-613eb22e04de?from=%2F%3Fdaire%3Db1c3cd06-182e-4021-81b6-d6f5159d14bc%26eyMin%3D2025%26esMin%3D249%23result-754b63c7-737e-4dd1-a587-613eb22e04de)
-
-
+* [Yargıtay Hukuk Genel Kurulu, 20.05.2026, E. 2025/249, K. 2026/335.](https://karararama.yargitay.gov.tr/kararlar/754b63c7-737e-4dd1-a587-613eb22e04de?from=%2F%3Fdaire%3Db1c3cd06-182e-4021-81b6-d6f5159d14bc%26eyMin%3D2025%26esMin%3D249%23result-754b63c7-737e-4dd1-a587-613eb22e04de)
 * Yargıtay 6. Hukuk Dairesi, 17.09.2026, E. 2026/2442, K. 2026/3246.
-*   [Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu, 08.05.2026, E. 2021/8, K. 2026/1.](https://www.resmigazete.gov.tr/eskiler/2026/06/20260630-7.pdf)
-
-
+* [Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu, 08.05.2026, E. 2021/8, K. 2026/1.](https://www.resmigazete.gov.tr/eskiler/2026/06/20260630-7.pdf)
 * Ankara Bölge Adliye Mahkemesi 20. Hukuk Dairesi, 11.09.2026, E. 2026/1899, K. 2026/1513.
